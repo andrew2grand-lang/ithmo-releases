@@ -1,31 +1,34 @@
 {
-  "version": "0.6.0-beta.4",
-  "notes": "Screens change cleanly again: no more squashed or doubled screens when you switch tabs or a send finishes. One cause of the window locking up when you change Appearance is fixed, and if Ithmo is stuck when you open it, the new copy ends the stuck one and starts. A paused transfer picks up again within seconds of the Wi-Fi coming back, and has a \"Try now\" link. A Clipboard sync switch on every tab: share with one computer, some or all. A \"Not shared\" note tells you when a private copy stayed put. Files you're about to send show as a grid of previews. Tips replace the tour, Help is seven short topics, and the speed has an ⓘ. The Shelf's × asks once before removing, and the keys on Windows are the size they are on the Mac.",
-  "pub_date": "2026-12-20T10:37:19Z",
+  "version": "0.6.0-beta.5",
+  "notes": "When the Wi-Fi drops, a transfer carries on within seconds of it coming back, also after a restart. One steady screen shows it, and files you add during a send go with it. What Ithmo has to say outside its window is now a small pill above the Dock or the taskbar, with keys that work at one click. It never takes the keyboard from you. Received: open, copy or show what came, and keep a big delivery loose or together in one folder. Copy gives you the real file. The Shelf has room to write: its box grows with your text, and opens as a page. Quit asks before a note is lost, and text that's too long can go as a file. The window remembers its size and place, and uses its room, from tiny to full screen. Dark is really neutral now. Report a problem saves a text file you can read first: names, addresses and file names are hidden in it. × and − work after files arrive, an old copy is never sent again after dictating, and Ithmo does much less while nothing happens. Clipboard sync stays in the tabs' row at every width, the logo stays in the middle of its rings, and × in Recent takes off only that row. Open at login is only in the downloaded app, and off until you turn it on. Macs need macOS 14 or later.",
+  "pub_date": "2026-12-24T18:22:06Z",
+  "needs": {
+    "macos": "14.0"
+  },
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjRPanhBdUFieThQUWRtVkdsWHVVdUpYMko0TTZhWVZwUXFiZ25xeVo0SE5hUUlxdnp0ZFBrb0F6R0tCQWVPTlVXN0R5aXNkdkk0VUV4V0JsSFRjS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyOTE4CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNApjbm81a1ppTm5oL0lHL0hxYlg3S09KM0d0eTBidlZIQmRCVU1IZVVmOFMvZ1ZHQ0RGQklIaENlaUp3WWp6TFlDV1BLZ1luTDlXNXEwY2J1UHVnZlJCZz09Cg==",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMis5TEdKNEU4em9Cd01zZGViZi9GUE5ObjhNMWE1d1QwcW1reGs2eFU0cG9taXh6T2hmY1F0UTltTUg1bFZ1YUw3MFpZSWxwcjFXbDBTWXFubGoxWFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2NDQ2CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNQp1b0NOZjlDa0dqY3k5YlFwZnRSRXFRM3RBTnN5NnQ5VUdiVEhRYXhMZ3RPWFg5L2tPZFF2czlQN0srUWJEZGhnSkFCVGdzRmNxaWVXVmhYdzQzTHdBUT09Cg==",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjRPanhBdUFieThQUWRtVkdsWHVVdUpYMko0TTZhWVZwUXFiZ25xeVo0SE5hUUlxdnp0ZFBrb0F6R0tCQWVPTlVXN0R5aXNkdkk0VUV4V0JsSFRjS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyOTE4CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNApjbm81a1ppTm5oL0lHL0hxYlg3S09KM0d0eTBidlZIQmRCVU1IZVVmOFMvZ1ZHQ0RGQklIaENlaUp3WWp6TFlDV1BLZ1luTDlXNXEwY2J1UHVnZlJCZz09Cg==",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMis5TEdKNEU4em9Cd01zZGViZi9GUE5ObjhNMWE1d1QwcW1reGs2eFU0cG9taXh6T2hmY1F0UTltTUg1bFZ1YUw3MFpZSWxwcjFXbDBTWXFubGoxWFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2NDQ2CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNQp1b0NOZjlDa0dqY3k5YlFwZnRSRXFRM3RBTnN5NnQ5VUdiVEhRYXhMZ3RPWFg5L2tPZFF2czlQN0srUWJEZGhnSkFCVGdzRmNxaWVXVmhYdzQzTHdBUT09Cg==",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjRPanhBdUFieThQUWRtVkdsWHVVdUpYMko0TTZhWVZwUXFiZ25xeVo0SE5hUUlxdnp0ZFBrb0F6R0tCQWVPTlVXN0R5aXNkdkk0VUV4V0JsSFRjS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyOTE4CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNApjbm81a1ppTm5oL0lHL0hxYlg3S09KM0d0eTBidlZIQmRCVU1IZVVmOFMvZ1ZHQ0RGQklIaENlaUp3WWp6TFlDV1BLZ1luTDlXNXEwY2J1UHVnZlJCZz09Cg==",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMis5TEdKNEU4em9Cd01zZGViZi9GUE5ObjhNMWE1d1QwcW1reGs2eFU0cG9taXh6T2hmY1F0UTltTUg1bFZ1YUw3MFpZSWxwcjFXbDBTWXFubGoxWFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2NDQ2CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNQp1b0NOZjlDa0dqY3k5YlFwZnRSRXFRM3RBTnN5NnQ5VUdiVEhRYXhMZ3RPWFg5L2tPZFF2czlQN0srUWJEZGhnSkFCVGdzRmNxaWVXVmhYdzQzTHdBUT09Cg==",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjRPanhBdUFieThQUWRtVkdsWHVVdUpYMko0TTZhWVZwUXFiZ25xeVo0SE5hUUlxdnp0ZFBrb0F6R0tCQWVPTlVXN0R5aXNkdkk0VUV4V0JsSFRjS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyOTE4CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNApjbm81a1ppTm5oL0lHL0hxYlg3S09KM0d0eTBidlZIQmRCVU1IZVVmOFMvZ1ZHQ0RGQklIaENlaUp3WWp6TFlDV1BLZ1luTDlXNXEwY2J1UHVnZlJCZz09Cg==",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMis5TEdKNEU4em9Cd01zZGViZi9GUE5ObjhNMWE1d1QwcW1reGs2eFU0cG9taXh6T2hmY1F0UTltTUg1bFZ1YUw3MFpZSWxwcjFXbDBTWXFubGoxWFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2NDQ2CWZpbGU6SXRobW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wLWJldGEuNQp1b0NOZjlDa0dqY3k5YlFwZnRSRXFRM3RBTnN5NnQ5VUdiVEhRYXhMZ3RPWFg5L2tPZFF2czlQN0srUWJEZGhnSkFCVGdzRmNxaWVXVmhYdzQzTHdBUT09Cg==",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMnladmhjRmZaSDFOeHNMcDd0RFZzUGFRQkd2c3JkYUlzVlBHSDNaWWhQdDhLc2pmT3BLdG1ORE1rNWlKNDQxQlNHMVNCWFRuUnVRMmhLbWxHcWhZekFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyODM0CWZpbGU6SXRobW9fMC42LjAtYmV0YS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMC1iZXRhLjQKOGtqU1BRQjhtTWw0RFFGMi9aVko3elVGakU1K3FwNGU3OEd1R0c3dnFJcmZ5VFlTY2xEV20rV2pXVHhtdHExKzdRUjBsYUtCNFdxdlBNbFkxOFFzQ3c9PQo=",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjZhcHh5ZWRtVUE2NGtYL2R2d0dPc081eW1ZbmRzNGczMXYyQkFXOHZSeko0bDNuVnY2U2txTDVZaEhvdFVmNkZ1K2xCTWgyZDgzVXNEUzBCajdFZUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM1MDQxCWZpbGU6SXRobW9fMC42LjAtYmV0YS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMC1iZXRhLjUKRDRBR3hkN09jbitIOGlyamtoR3IwakQ3dWZUQzlUTFBaL2VnYnh6ZHZiSmlab1dONnFzc2VGM3V4eWp4L2JzK012SzZyL2ZWUWRCU2ZTY3VMbzRNQWc9PQo=",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMnladmhjRmZaSDFOeHNMcDd0RFZzUGFRQkd2c3JkYUlzVlBHSDNaWWhQdDhLc2pmT3BLdG1ORE1rNWlKNDQxQlNHMVNCWFRuUnVRMmhLbWxHcWhZekFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyODM0CWZpbGU6SXRobW9fMC42LjAtYmV0YS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMC1iZXRhLjQKOGtqU1BRQjhtTWw0RFFGMi9aVko3elVGakU1K3FwNGU3OEd1R0c3dnFJcmZ5VFlTY2xEV20rV2pXVHhtdHExKzdRUjBsYUtCNFdxdlBNbFkxOFFzQ3c9PQo=",
-      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.4/Ithmo_0.6.0-beta.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSKzRSUUIvYnBwMjZhcHh5ZWRtVUE2NGtYL2R2d0dPc081eW1ZbmRzNGczMXYyQkFXOHZSeko0bDNuVnY2U2txTDVZaEhvdFVmNkZ1K2xCTWgyZDgzVXNEUzBCajdFZUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM1MDQxCWZpbGU6SXRobW9fMC42LjAtYmV0YS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMC1iZXRhLjUKRDRBR3hkN09jbitIOGlyamtoR3IwakQ3dWZUQzlUTFBaL2VnYnh6ZHZiSmlab1dONnFzc2VGM3V4eWp4L2JzK012SzZyL2ZWUWRCU2ZTY3VMbzRNQWc9PQo=",
+      "url": "https://github.com/andrew2grand-lang/ithmo-releases/releases/download/v0.6.0-beta.5/Ithmo_0.6.0-beta.5_x64-setup.exe"
     }
   }
 }
